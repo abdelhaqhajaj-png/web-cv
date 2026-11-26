@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABDELHAK HAJJAJ — CV</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧑🏻‍💻</text></svg>" />
+  <meta name="description" content="Personal CV of John Doe, Full-Stack Developer" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Fira+Code&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS (Animate On Scroll) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">&lt;ABDELHAK<span>HAJJAJ</span>/&gt;</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-text" data-aos="fade-right">
+        <p class="greeting">Hello, I'm</p>
+        <h1 class="name">ABDELHAK <span class="highlight">HAJJA</span></h1>
+        <h2 class="title">
+          <span id="typed"></span><span class="cursor">|</span>
+        </h2>
+        <p class="tagline">
+          I build elegant, fast and user-friendly web experiences.
+          Passionate about clean code and great design.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Hire Me
+          </a>
+          <a href="abdelhak hajjaj cv.pdf" target="_blank" class="btn btn-outline">
+  <i class="fas fa-download"></i> View CV
+</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/abdelhaqhajaj-png" aria-label="GitHub"  target="_blank"><i class="fab fa-github"></i></a>
+          <a target="_blank" href="https://www.linkedin.com/in/hajjaj-abdelhak-925b2335a/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3B8Oq5ShI%2FQGS0C%2FHWLhESkQ%3D%3D" aria-label="LinkedIn"  ><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/kim_777a?igsh=MTI1MG4wYXl0eHJ5cg==" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"  ></i></a>
+          <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox" aria-label="Email"  target="_blank"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+  <div class="avatar">
+    <img src="Design sans titre.png" alt="John Doe" />
+  </div>
+</div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down">
+      <i class="fas fa-chevron-down"></i>
+    </a>
+  </header>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">About Me</h2>
+      <div class="about-grid">
+        <div class="about-image" data-aos="fade-right">
+          <img src="abdo.jpeg" alt="About" />
+        </div>
+        <div class="about-text" data-aos="fade-left">
+          <h3>A passionate <span class="highlight">developer</span> based in Casablanca</h3>
+          <p>
+A graduate in Web Development, I am passionate about creating modern and effective digital solutions. Through my projects, I have gained solid experience in the design, development, and optimization of websites and web applications, using both front-end and back-end technologies. Meticulous and solution-oriented, I place great importance on code quality, user experience, and meeting deadlines. Curious and constantly evolving, I am motivated to take on new challenges and deliver innovative solutions to effectively contribute to the success of your projects.
+          </p>
+          <p>
+            When I'm not coding, you'll find me reading, hiking, or
+            experimenting with new technologies.
+          </p>
+          <div class="info-grid">
+            <div><strong>Name:</strong> ABDELHAK HAJJAJ</div>
+            <div><strong>Age:</strong> 23</div>
+            <div><strong>Email:</strong> abdelhaqhajaj@gmail.com</div>
+            <div><strong>Location:</strong> Casablanca, Maroc</div>
+            <div><strong>Freelance:</strong> <span class="available">Available</span></div>
+            <div><strong>Languages:</strong> EN, FR, AR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">My Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card" data-aos="zoom-in">
+          <i class="fab fa-html5"></i>
+          <h4>HTML5</h4>
+          <div class="progress"><div class="bar" data-width="95"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in">
+          <i class="fab fa-css3-alt"></i>
+          <h4>CSS3</h4>
+          <div class="progress"><div class="bar" data-width="90"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in">
+          <i class="fab fa-js"></i>
+          <h4>JavaScript</h4>
+          <div class="progress"><div class="bar" data-width="88"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in">
+          <i class="fab fa-react"></i>
+          <h4>React</h4>
+          <div class="progress"><div class="bar" data-width="85"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in">
+          <i class="fab fa-node-js"></i>
+          <h4>Node.js</h4>
+          <div class="progress"><div class="bar" data-width="80"></div></div>
+        </div>
+        <div class="skill-card" data-aos="zoom-in">
+          <i class="fab fa-php"></i>
+          <h4>Python</h4>
+          <div class="progress"><div class="bar" data-width="75"></div></div>
+        </div>
+       <div class="skill-card" data-aos="zoom-in">
+  <i class="fas fa-bezier-curve"></i>
+  <h4>Illustrator</h4>
+  <div class="progress"><div class="bar" data-width="100"></div></div>
+</div>
+
+<div class="skill-card" data-aos="zoom-in">
+  <i class="fas fa-paint-brush"></i>
+  <h4>Photoshop</h4>
+  <div class="progress"><div class="bar" data-width="90"></div></div>
+</div>
+
+<div class="skill-card" data-aos="zoom-in">
+  <i class="fas fa-video"></i>
+  <h4>Premiere Pro</h4>
+  <div class="progress"><div class="bar" data-width="80"></div></div>
+</div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <section class="section experience" id="experience">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Experience & Education</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">2022 — 2024</span>
+            <h3>Web Developer & Multimedia Designer</h3>
+            <h4> INSTITUT QUASAR • marrakech</h4>
+            <p>Developed and maintained multiple client projects using modern web technologies.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="date">2024 — 2025</span>
+            <h3>University of marrakech</h3>
+            <h4>FACULTE DES SCIENCES SEMLALIA - MARRAKECH</h4>
+            <p>Specialized in Web network and security.</p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Featured Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card" data-aos="flip-left">
+          <div class="project-img">
+            <img src="E-Commerce Platform.jpg" alt="Project 1" />
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce Platform</h3>
+            <p>A full-featured online store with payments, cart and admin panel.</p>
+            <div class="tags">
+              <span>React</span><span>Node.js</span><span>MongoDB</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-aos="flip-left">
+          <div class="project-img">
+            <img src="Task Manager AppTask Manager App.jpg" alt="Project 2" />
+          </div>
+          <div class="project-body">
+            <h3>Task Manager App</h3>
+            <p>A beautiful productivity app with drag-and-drop and real-time sync.</p>
+            <div class="tags">
+              <span>Vue</span><span>Firebase</span><span>Tailwind</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-aos="flip-left">
+          <div class="project-img">
+            <img src="AI Chat Assistant.jpg" alt="Project 3" />
+          </div>
+          <div class="project-body">
+            <h3>AI Chat Assistant</h3>
+            <p>A smart chatbot powered by OpenAI with a sleek conversational UI.</p>
+            <div class="tags">
+              <span>Python</span><span>FastAPI</span><span>OpenAI</span>
+            </div>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+      <p class="section-sub" data-aos="fade-up">Have a project in mind? Let's talk!</p>
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right">
+          <div class="info-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:john@example.com">abdelhaqhajaj@gmail.com</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <h4>Phone</h4>
+              <a href="tel:+33600000000">+212 698467440</a>
+            </div>
+          </div>
+          <div class="info-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <h4>Location</h4>
+              <p>Casablanca, Maroc</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" data-aos="fade-left">
+          <div class="form-row">
+            <input type="text" id="name" placeholder="Your Name" required />
+            <input type="email" id="email" placeholder="Your Email" required />
+          </div>
+          <input type="text" id="subject" placeholder="Subject" required />
+          <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 ABDELHAK HAJJAJ</p>
+    </div>
+  </footer>
+
+ 
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
